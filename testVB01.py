@@ -6,4 +6,4 @@ temperatuur = 21.4
 luchtvochtigheid = 45
 
 st.metric("Temperatuur", f"{temperatuur} °C")
-st.m
+st.metric("Luchtvochtigheid", f"{luchtvochtigheid} %")
